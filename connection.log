@@ -1,0 +1,38 @@
+2026-11-28 18:13:43  Monitoring started (interval 10s, log: C:\Users\mad\git\internet-tester\connection.log)
+2026-11-28 18:13:44  INITIAL: Internet (https://google.com) is UP
+2026-11-28 18:13:44  INITIAL: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 18:14:28  Monitoring started (interval 10s, log: C:\Users\mad\git\internet-tester\connection.log)
+2026-11-28 18:14:33  INITIAL: Internet (https://google.com) is UP
+2026-11-28 18:14:33  INITIAL: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 18:22:59  CHANGED: Internet (https://google.com) is DOWN
+2026-11-28 18:23:04  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 18:23:53  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 18:24:11  CHANGED: Internet (https://google.com) is UP
+2026-11-28 18:31:00  CHANGED: Internet (https://google.com) is DOWN
+2026-11-28 18:31:05  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 18:31:55  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 18:32:17  CHANGED: Internet (https://google.com) is UP
+2026-11-28 19:42:15  CHANGED: Internet (https://google.com) is DOWN
+2026-11-28 19:42:59  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 19:43:16  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 19:43:30  CHANGED: Internet (https://google.com) is UP
+2026-11-28 19:43:35  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 19:43:51  CHANGED: Internet (https://google.com) is DOWN
+2026-11-28 19:44:13  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 19:44:50  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 19:45:07  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 19:45:28  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 19:46:28  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 19:46:48  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 19:47:50  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 19:48:11  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 19:48:31  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 19:49:08  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 19:50:27  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-28 19:50:53  CHANGED: Internet (https://google.com) is UP
+2026-11-28 20:13:36  CHANGED: Internet (https://google.com) is DOWN
+2026-11-28 20:13:47  CHANGED: Internet (https://google.com) is UP
+2026-11-28 20:18:39  CHANGED: Internet (https://google.com) is DOWN
+2026-11-28 20:18:54  CHANGED: Internet (https://google.com) is UP
+2026-11-28 20:19:16  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-28 20:21:23  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
