@@ -34,7 +34,8 @@ function Test-Url([string]$Url, [int]$Timeout) {
 	if (-not $completed) {
 		Stop-Job -Job $job -ErrorAction SilentlyContinue
 		Remove-Job -Job $job -Force -ErrorAction SilentlyContinue
-		Write-Log "TIMEOUT $Timeout SECONDS"
+		# Treat a hang as unreachable; the caller's state tracking already
+		# logs this as a DOWN status change, so no separate log entry here.
 		return $false
 	}
 
