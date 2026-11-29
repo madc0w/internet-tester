@@ -58,11 +58,11 @@ Write-Log "Monitoring started (interval ${IntervalSeconds}s, log: $LogFile)"
 while ($true) {
 	foreach ($t in $targets) {
 		$ok = Test-Url $t.Url $TimeoutSeconds
-		if (-not $ok) { Send-Beep }
 		if (-not $state.ContainsKey($t.Name) -or $state[$t.Name] -ne $ok) {
 			$status = if ($ok) { 'UP' } else { 'DOWN' }
 			$prefix = if ($state.ContainsKey($t.Name)) { 'CHANGED' } else { 'INITIAL' }
 			Write-Log ('{0}: {1} ({2}) is {3}' -f $prefix, $t.Name, $t.Url, $status)
+			if (-not $ok) { Send-Beep }
 			$state[$t.Name] = $ok
 		}
 	}

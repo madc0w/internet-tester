@@ -960,3 +960,37 @@
 2026-11-29 15:56:21  TIMEOUT 5 SECONDS
 2026-11-29 15:56:21  CHANGED: Internet (https://google.com) is DOWN
 2026-11-29 15:56:36  CHANGED: Internet (https://google.com) is UP
+2026-11-29 15:58:33  TIMEOUT 5 SECONDS
+2026-11-29 15:58:33  CHANGED: Internet (https://google.com) is DOWN
+2026-11-29 15:58:48  CHANGED: Internet (https://google.com) is UP
+2026-11-29 15:59:27  TIMEOUT 5 SECONDS
+2026-11-29 15:59:27  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-29 15:59:42  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-29 16:05:08  TIMEOUT 5 SECONDS
+2026-11-29 16:05:08  CHANGED: Internet (https://google.com) is DOWN
+2026-11-29 16:05:25  CHANGED: Internet (https://google.com) is UP
+2026-11-29 16:07:33  TIMEOUT 5 SECONDS
+2026-11-29 16:07:34  CHANGED: Internet (https://google.com) is DOWN
+2026-11-29 16:07:46  CHANGED: Internet (https://google.com) is UP
+2026-11-29 16:11:33  TIMEOUT 5 SECONDS
+2026-11-29 16:11:34  CHANGED: Internet (https://google.com) is DOWN
+2026-11-29 16:11:49  CHANGED: Internet (https://google.com) is UP
+2026-11-29 16:13:03  TIMEOUT 5 SECONDS
+2026-11-29 16:13:04  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-29 16:13:15  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
+2026-11-29 16:27:28  TIMEOUT 5 SECONDS
+2026-11-29 16:27:29  CHANGED: Internet (https://google.com) is DOWN
+2026-11-29 16:27:42  CHANGED: Internet (https://google.com) is UP
+2026-11-29 16:27:58  TIMEOUT 5 SECONDS
+2026-11-29 16:27:58  CHANGED: Internet (https://google.com) is DOWN
+2026-11-29 16:28:15  TIMEOUT 5 SECONDS
+2026-11-29 16:28:28  CHANGED: Internet (https://google.com) is UP
+2026-11-29 16:28:58  TIMEOUT 5 SECONDS
+2026-11-29 16:28:59  CHANGED: Internet (https://google.com) is DOWN
+2026-11-29 16:29:14  CHANGED: Internet (https://google.com) is UP
+2026-11-29 16:29:31  TIMEOUT 5 SECONDS
+2026-11-29 16:29:31  CHANGED: Internet (https://google.com) is DOWN
+2026-11-29 16:29:45  TIMEOUT 5 SECONDS
+2026-11-29 16:29:45  CHANGED: Fritzbox router (http://192.168.178.1/) is DOWN
+2026-11-29 16:29:57  CHANGED: Internet (https://google.com) is UP
+2026-11-29 16:29:57  CHANGED: Fritzbox router (http://192.168.178.1/) is UP
